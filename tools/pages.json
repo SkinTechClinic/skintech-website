@@ -100,6 +100,16 @@
   "article": null
  },
  {
+  "file": "journal/is-laserontharing-blijvend.html",
+  "url": "https://skintechclinic.nl/journal/is-laserontharing-blijvend",
+  "title": "Is laserontharing blijvend? | SkinTech Laser Clinic",
+  "name": "Is laserontharing blijvend? Het eerlijke antwoord",
+  "desc": "Laser kan haargroei voor lange tijd duidelijk verminderen. Dat elk haartje voorgoed wegblijft, kan niemand beloven. Wat de bronnen erover zeggen.",
+  "route": "journal",
+  "lang": "nl",
+  "article": "is-laserontharing-blijvend"
+ },
+ {
   "file": "journal/laser-guide.html",
   "url": "https://skintechclinic.nl/journal/laser-guide",
   "title": "Laserontharing: wat je vooraf moet weten | SkinTech",
@@ -288,6 +298,16 @@
   "route": "terms",
   "lang": "en",
   "article": null
+ },
+ {
+  "file": "en/journal/is-laserontharing-blijvend.html",
+  "url": "https://skintechclinic.nl/en/journal/is-laserontharing-blijvend",
+  "title": "Is laser hair removal permanent? | SkinTech Laser Clinic",
+  "name": "Is laser hair removal permanent? The honest answer",
+  "desc": "Laser can clearly reduce hair growth for a long time. Nobody can promise that every hair stays away for good. What the sources say.",
+  "route": "journal",
+  "lang": "en",
+  "article": "is-laserontharing-blijvend"
  },
  {
   "file": "en/journal/laser-guide.html",

@@ -24,8 +24,8 @@
   "date": "2026-11-25"
  },
  "journal.html": {
-  "hash": "e8debba230fff315",
-  "date": "2026-11-24"
+  "hash": "d9fc9632e3fb788c",
+  "date": "2026-12-03"
  },
  "contact.html": {
   "hash": "e844c4d6296e22bc",
@@ -100,8 +100,8 @@
   "date": "2026-11-25"
  },
  "en/journal.html": {
-  "hash": "39e3f2b62f58bf01",
-  "date": "2026-11-24"
+  "hash": "0cec1f333cba4c75",
+  "date": "2026-12-03"
  },
  "en/contact.html": {
   "hash": "b81d061d19be5f8b",
@@ -150,5 +150,13 @@
  "en/journal/huidverbetering-amsterdam.html": {
   "hash": "caeb67311a692396",
   "date": "2026-11-24"
+ },
+ "journal/is-laserontharing-blijvend.html": {
+  "hash": "2d8a67aa43a3860c",
+  "date": "2026-12-03"
+ },
+ "en/journal/is-laserontharing-blijvend.html": {
+  "hash": "adbb4e424e900932",
+  "date": "2026-12-03"
  }
 }

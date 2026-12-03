@@ -16,6 +16,7 @@ The site is in Dutch (default) and English (addresses under /en). Contact: info@
 - [Contact and waiting list](https://skintechclinic.nl/en/contact): Tell us a little about your skin and your goals. We open in the second quarter of 2027 and will answer your question by email.
 
 ## Journal (English)
+- [Is laser hair removal permanent? The honest answer](https://skintechclinic.nl/en/journal/is-laserontharing-blijvend): Laser can clearly reduce hair growth for a long time. Nobody can promise that every hair stays away for good. What the sources say.
 - [Laser hair removal: everything you need to know before your first session](https://skintechclinic.nl/en/journal/laser-guide): From preparation to aftercare — a complete overview of what to expect from laser hair removal with the GentleMax Pro Plus.
 - [Skin type I to VI: why it matters for your treatment](https://skintechclinic.nl/en/journal/skin-types): Not every skin responds the same way. We explain why your skin type decides how a laser is set.
 - [Glacē Glow Facial: how the treatment works](https://skintechclinic.nl/en/journal/glace-glow): Hydrodermabrasion, a cupping massage and LED light: what the Candela Glacē does and what you can expect.
@@ -37,6 +38,7 @@ The site is in Dutch (default) and English (addresses under /en). Contact: info@
 - [Contact en wachtlijst](https://skintechclinic.nl/contact): Vertel ons iets over jouw huid en doelen. We openen in het tweede kwartaal van 2027 en beantwoorden je vraag per e-mail.
 
 ## Journal (Nederlands)
+- [Is laserontharing blijvend? Het eerlijke antwoord](https://skintechclinic.nl/journal/is-laserontharing-blijvend): Laser kan haargroei voor lange tijd duidelijk verminderen. Dat elk haartje voorgoed wegblijft, kan niemand beloven. Wat de bronnen erover zeggen.
 - [Laserontharing: alles wat je moet weten voor je eerste sessie](https://skintechclinic.nl/journal/laser-guide): Van voorbereiding tot nazorg — een compleet overzicht van wat je kunt verwachten bij laserontharing met de GentleMax Pro Plus.
 - [Huidtype I t/m VI: waarom het uitmaakt voor jouw behandeling](https://skintechclinic.nl/journal/skin-types): Niet elke huid reageert hetzelfde. We leggen uit waarom je huidtype bepaalt hoe een laser wordt ingesteld.
 - [Glacē Glow Facial: hoe de behandeling werkt](https://skintechclinic.nl/journal/glace-glow): Hydrodermabrasie, een cupping-massage en ledlicht: wat de Candela Glacē doet en wat je ervan mag verwachten.

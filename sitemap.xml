@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://skintechclinic.nl/journal</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/journal"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/journal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/journal"/>
@@ -55,6 +55,13 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/contact"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/contact"/>
+  </url>
+  <url>
+    <loc>https://skintechclinic.nl/journal/is-laserontharing-blijvend</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/journal/is-laserontharing-blijvend"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/journal/is-laserontharing-blijvend"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/journal/is-laserontharing-blijvend"/>
   </url>
   <url>
     <loc>https://skintechclinic.nl/journal/laser-guide</loc>
@@ -163,7 +170,7 @@
   </url>
   <url>
     <loc>https://skintechclinic.nl/en/journal</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/journal"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/journal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/journal"/>
@@ -174,6 +181,13 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/contact"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/contact"/>
+  </url>
+  <url>
+    <loc>https://skintechclinic.nl/en/journal/is-laserontharing-blijvend</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/journal/is-laserontharing-blijvend"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/journal/is-laserontharing-blijvend"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/journal/is-laserontharing-blijvend"/>
   </url>
   <url>
     <loc>https://skintechclinic.nl/en/journal/laser-guide</loc>
