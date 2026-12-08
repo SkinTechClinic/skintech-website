@@ -496,7 +496,11 @@ function submitBooking() {
   if (btn) { btn.disabled = true; btn.style.opacity = '0.6'; btn.textContent = bk('sending'); }
   fetch(FORM_ENDPOINT, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } })
     .then(function(r) { if (!r.ok) throw new Error('status ' + r.status); })
-    .then(function() { bookingSending = false; bookingStep = 4; renderBooking(); })
+    .then(function() {
+      bookingSending = false; bookingStep = 4; renderBooking();
+      // Count the sign-up in Google Analytics. gtag exists only after a yes to statistics; no form contents are sent.
+      if (!test && typeof window.gtag === 'function') { try { window.gtag('event', 'waitlist_signup'); } catch (e) {} }
+    })
     .catch(function() {
       bookingSending = false;
       if (box) { box.textContent = bk('error'); box.style.display = 'block'; }

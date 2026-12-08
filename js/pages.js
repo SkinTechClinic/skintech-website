@@ -1041,7 +1041,7 @@ function renderPrivacy() {
     <p>Taalvoorkeur (NL/EN) en cookiebannervoorkeur. Deze cookies zijn strikt noodzakelijk voor het functioneren van de website.</p>
 
     <h4>4.2 Statistieken (alleen met uw toestemming)</h4>
-    <p>Wij gebruiken Google Analytics 4 van Google Ireland Limited om te zien welke pagina's worden bezocht en hoe bezoekers ons vinden. De cookies blijven maximaal 13 maanden na uw laatste bezoek staan en gegevens op bezoekersniveau worden 2 maanden bewaard.</p>
+    <p>Wij gebruiken Google Analytics 4 van Google Ireland Limited om te zien welke pagina's worden bezocht en hoe bezoekers ons vinden. De cookies blijven maximaal 13 maanden na uw laatste bezoek staan en gegevens op bezoekersniveau worden 2 maanden bewaard. Als u zich voor de wachtlijst aanmeldt, tellen wij dat in deze statistieken als één aanmelding; de gegevens die u in het formulier invult, gaan daarbij niet naar Google.</p>
 
     <h4>4.3 Advertenties (alleen met uw toestemming)</h4>
     <p>Wij gebruiken de Meta Pixel van Meta Platforms Ireland Limited om onze advertenties op Instagram en Facebook te meten en om advertenties te tonen aan mensen die deze website hebben bezocht. De cookies van Meta blijven maximaal 3 maanden na uw laatste bezoek staan.</p>
@@ -1091,7 +1091,7 @@ function renderPrivacy() {
     <h3>11. Wijzigingen</h3>
     <p>Wij behouden ons het recht voor dit privacybeleid te wijzigen. De meest recente versie is altijd beschikbaar op deze pagina. Bij substantiële wijzigingen informeren wij u via de website.</p>
 
-    <p style="margin-top:40px; color:var(--muted); font-size:13px;">Laatst bijgewerkt: november 2026. Versie 2.1.</p>
+    <p style="margin-top:40px; color:var(--muted); font-size:13px;">Laatst bijgewerkt: december 2026. Versie 2.2.</p>
     </div></section>`;
   } else {
     return `<section class="page-head"><div class="container">
@@ -1140,7 +1140,7 @@ function renderPrivacy() {
     <p>Language preference (NL/EN) and cookie banner preference. These cookies are strictly necessary for the operation of the website.</p>
 
     <h4>4.2 Statistics (only with your consent)</h4>
-    <p>We use Google Analytics 4 from Google Ireland Limited to see which pages are visited and how visitors find us. Its cookies stay for at most 13 months after your last visit, and visitor-level data is kept for 2 months.</p>
+    <p>We use Google Analytics 4 from Google Ireland Limited to see which pages are visited and how visitors find us. Its cookies stay for at most 13 months after your last visit, and visitor-level data is kept for 2 months. If you join the waiting list, we count that in these statistics as one sign-up; the details you enter in the form are not sent to Google.</p>
 
     <h4>4.3 Advertising (only with your consent)</h4>
     <p>We use the Meta Pixel from Meta Platforms Ireland Limited to measure our adverts on Instagram and Facebook and to show adverts to people who visited this site. Meta's cookies stay for at most 3 months after your last visit.</p>
@@ -1190,7 +1190,7 @@ function renderPrivacy() {
     <h3>11. Changes</h3>
     <p>We reserve the right to amend this privacy policy. The most recent version is always available on this page. In the event of substantial changes, we will inform you via the website.</p>
 
-    <p style="margin-top:40px; color:var(--muted); font-size:13px;">Last updated: November 2026. Version 2.1.</p>
+    <p style="margin-top:40px; color:var(--muted); font-size:13px;">Last updated: December 2026. Version 2.2.</p>
     </div></section>`;
   }
 }
