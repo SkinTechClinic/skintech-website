@@ -20,7 +20,7 @@ function renderHome() {
     intro: 'Voor een gladdere huid, meer comfort en zichtbaar verzorgde resultaten — met geavanceerde technologie, persoonlijke aandacht en een rustige clinic experience.',
     bookBtn: 'Op de wachtlijst', scanBtn: 'Gratis huidscan',
     heroSub: 'Geavanceerde technologie · Persoonlijke huidanalyse · Rustige clinic-ervaring',
-    stat1: 'Behandelingen', stat2: 'Huidtypes behandeld', stat3: 'Specialist per cliënt',
+    stat1: 'Behandelingen', stat2: 'Huidtypes', stat3: 'Specialist per cliënt',
     aboutEy: 'Over ons',
     aboutH: 'Waar technologie en<br/>huidverzorging <i>samenkomen.</i>',
     aboutP: 'Bij SkinTech Laser Clinic combineren we hoogwaardige laser- en huidtechnologie met een persoonlijke, rustige benadering. Onze laser- en huidbehandelingen zijn ontworpen voor mensen die duidelijke resultaten willen, maar ook comfort, veiligheid en vertrouwen belangrijk vinden.',
@@ -72,7 +72,7 @@ function renderHome() {
     intro: 'For smoother skin, lasting comfort and visibly refined results — with advanced technology, personal attention and a calm clinic experience.',
     bookBtn: 'Join the waiting list', scanBtn: 'Free skin scan',
     heroSub: 'Advanced technology · Personal skin analysis · Calm clinic experience',
-    stat1: 'Treatments', stat2: 'Skin types treated', stat3: 'Specialist per client',
+    stat1: 'Treatments', stat2: 'Skin types', stat3: 'Specialist per client',
     aboutEy: 'About us',
     aboutH: 'Where technology and<br/>skin care <i>meet.</i>',
     aboutP: 'At SkinTech Laser Clinic we combine advanced laser and skin technology with a personal, calm approach. Our laser and skin treatments are designed for people who want clear results and also value comfort, safety and trust.',
@@ -141,7 +141,7 @@ function renderHome() {
     </div>
     <div class="hero-bottom">
       <div class="hero-marquee-stat"><strong>05</strong><span>${c.stat1}</span></div>
-      <div class="hero-marquee-stat"><strong>VI</strong><span>${c.stat2}</span></div>
+      <div class="hero-marquee-stat"><strong>I–VI</strong><span>${c.stat2}</span></div>
       <div class="hero-marquee-stat"><strong>1:1</strong><span>${c.stat3}</span></div>
       <div class="hero-marquee-stat" style="text-align:right;"><strong>↓</strong><span>Scroll</span></div>
     </div>

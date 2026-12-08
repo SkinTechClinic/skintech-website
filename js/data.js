@@ -38,10 +38,10 @@ const fingerprintSVG = `
 const SERVICES = [
   { id:'laser', num:'01', name:'Laserontharing', italic:'ontharing', nav:'Laserontharing', duration:'30–60 min', sessions:'6–8 sessies',
     img:'/assets/service-laser.webp',
-    blurb:'Precisie-laserbehandeling voor langdurige haarreductie, geschikt voor elk huidtype.',
-    desc:'Ons signature-protocol met de GentleMax Pro Plus zorgt voor duurzame haarreductie met minimaal ongemak. Afgestemd op jouw huidtype en ontworpen voor zichtbaar resultaat vanaf de eerste sessies.',
-    forWho:'Voor iedereen die langdurige haarreductie wil, zonder de onderhoudsroutine — veilig voor Fitzpatrick-huidtypes I t/m VI.',
-    benefits:['Zichtbare reductie vanaf de eerste sessies','Comfortabel dankzij geïntegreerde koeling','Veilig voor elk huidtype, ook donkerder tinten','Elke sessie opnieuw gekalibreerd'],
+    blurb:'Laserontharing voor langdurige haarreductie, met instellingen die we afstemmen op jouw huidtype.',
+    desc:'We werken met de GentleMax Pro Plus van Candela, een laser met twee golflengten. Laserontharing vermindert de haargroei over een reeks sessies; hoeveel, verschilt per persoon.',
+    forWho:'Voor iedereen die langdurige haarreductie wil, zonder de onderhoudsroutine. Volgens Candela is de GentleMax Pro Plus te gebruiken bij huidtypes I t/m VI. Of het bij jouw huid en haar past, bekijken we tijdens het consult.',
+    benefits:['Langdurige haarreductie over een reeks sessies','Comfortabel dankzij geïntegreerde koeling','Twee lasers in één apparaat, voor een lichtere en een donkerdere huid','Elke sessie opnieuw gekalibreerd'],
     expect:'Een kort consult, een patchtest en een behandeling die voelt als een warme puls tegen koele lucht.',
     pricing:[
       {label:'Bovenlip / kin / oksels', value:'Vanaf €35'},
@@ -208,21 +208,21 @@ const TECH = [
     p1:'De kern van onze Glow Facial. Volgens Candela combineert de Glacē hydrodermabrasie met een cupping-massage en ledlicht: een opzetstuk exfolieert de huid terwijl serums eroverheen stromen, waarna een massage en een kalmerende afsluiting volgen.',
     p2:'Candela noemt de behandeling geschikt voor veel huidtypen, met weinig tot geen hersteltijd. Het is verzorging: de Glacē is niet bedoeld om huidaandoeningen te behandelen.'
   },
-  { id:'ionto', name:'IONTO Beauty Tower + Peel Sono', sub:'Professioneel multi-modaliteit station', type:'Facial support', region:'Gezicht', tones:'Alle huidtypes',
+  { id:'ionto', name:'IONTO Beauty Tower + Peel Sono', sub:'Professioneel multi-modaliteit station', type:'Facial support', region:'Gezicht', tones:'',
     p1:'Ons behandeltorencomplex bundelt vapor, galvanische en hoogfrequente stromen, Peel Sono-ultrasoon en microdermabrasie in één clinical-grade unit. Het vormt de ruggengraat van elke facial die we leveren — van diepe reiniging tot verfijnde afwerking.',
     p2:'Het is, kortweg, het stille werkpaard van de behandelruimte. De huid krijgt er precies wat ze nodig heeft, zonder overbehandeling.'
   },
-  { id:'scanner', name:'Sylton Observ 520x', sub:'Multi-spectrum huidanalyse', type:'Consult', region:'Gezicht', tones:'Alle huidtypes',
+  { id:'scanner', name:'Sylton Observ 520x', sub:'Multi-spectrum huidanalyse', type:'Consult', region:'Gezicht', tones:'',
     p1:'Onze huidscanner fotografeert je gezicht in verschillende soorten licht en maakt pigmentatie, roodheid en textuur zichtbaar. Het is het startpunt van elk doordacht behandelplan — en een nulmeting waar we op lange termijn steeds naar terugkeren.',
-    p2:'Jouw huid, gemeten — niet ingeschat.'
+    p2:'Jouw huid, gefotografeerd in verschillende soorten licht.'
   },
 ];
 
 const FAQS = [
   { q:'Hoeveel laserontharing-sessies heb ik nodig?', a:'De meeste mensen hebben 6 tot 8 sessies nodig, met een tussenpauze van 4–6 weken voor het gezicht en 6–8 weken voor het lichaam. Haar groeit in cycli en de laser werkt alleen in op haar in de actieve groeifase — geduld is onderdeel van het protocol. Eén of twee onderhoudsbehandelingen per jaar houden het resultaat in stand.' },
-  { q:'Is de behandeling geschikt voor mijn huidtype?', a:'Ja. De GentleMax Pro Plus is gekalibreerd voor Fitzpatrick-huidtypes I tot en met VI, inclusief donkere en reactieve huid. Elke sessie begint met een huidlezing en een instelling op maat — we werken niet met één standaardprotocol.' },
+  { q:'Is de behandeling geschikt voor mijn huidtype?', a:'Volgens Candela is de GentleMax Pro Plus te gebruiken bij huidtypes I t/m VI. Of het bij jouw huid en haar past, bekijken we tijdens het consult, en de instellingen kiezen we per sessie.' },
   { q:'Voel ik veel tijdens de behandeling?', a:'De laser voelt voor de meeste mensen als een warme elastische knip, verzacht door de geïntegreerde koeling. Facials zijn kalmerend of verfrissend-koel. Verdoving is in de regel niet nodig, en we pauzeren op elk moment dat jij dat wilt.' },
-  { q:'Hoe bereid ik me voor op mijn eerste sessie?', a:'Vermijd directe zon en zelfbruiner twee weken van tevoren, en laat de behandelzone vier weken met rust (niet harsen of epileren). Scheer de zone 24 uur voor je afspraak. Kom met een schone huid — geen crème of deodorant in de zone. Je ontvangt bij je boeking een volledig voorbereidings­advies.' },
+  { q:'Hoe bereid ik me voor op mijn eerste sessie?', a:'Vermijd directe zon en zelfbruiner twee weken van tevoren, en laat de behandelzone vier weken met rust (niet harsen of epileren). Scheer de zone 24 uur voor je afspraak. Kom met een schone huid — geen crème of deodorant in de zone. Zodra je kunt boeken, ontvang je bij je afspraak een volledig voorbereidings­advies.' },
   { q:'Hoe ziet de nazorg eruit?', a:'Reken op milde warmte of roodheid gedurende enkele uren. Gebruik de eerste week SPF 50, vermijd sauna, intensief sporten en hete douches de eerste 24 uur, en laat actieve ingrediënten (retinol, zuren) 3 tot 5 dagen achterwege. Drink goed en wees zacht voor de huid — van binnen en van buiten.' },
   { q:'Wat is het verschil tussen de Deep Cleansing en de Glacē Glow?', a:'De Deep Cleansing Facial is een verhelderende reset, opgebouwd rond extracties en het herstellen van de balans — ideaal wanneer de huid verstopt of reactief aanvoelt. De Glacē Glow is een behandeling met de Glacē van Candela: reinigen, exfoliëren en hydrateren, met een cupping-massage en ledlicht. Je kunt beide behandelingen ook afwisselen, bijvoorbeeld per seizoen.' },
   { q:'Heb ik een consult nodig vóór de behandeling?', a:'Ja — elke nieuwe cliënt begint met een huidscan en consult. Zo kunnen we je huid lezen, je doelen begrijpen en een onderbouwd plan schrijven. De huidscan is altijd gratis en volledig vrijblijvend.' },
@@ -329,7 +329,7 @@ const T = {
     heroIntro:'Voor een gladdere huid, meer comfort en zichtbaar verzorgde resultaten — met geavanceerde technologie, persoonlijke aandacht en een rustige clinic experience.',
     heroBook:'Op de wachtlijst', heroScan:'Gratis huidscan',
     heroSub:'Geavanceerde technologie · Persoonlijke huidanalyse · Rustige clinic-ervaring',
-    stat1:'Behandelingen', stat2:'Huidtypes behandeld', stat3:'Specialist per cliënt',
+    stat1:'Behandelingen', stat2:'Huidtypes', stat3:'Specialist per cliënt',
     footerCta:'Opening in het <i>tweede kwartaal van 2027</i> — <a href="#" data-book>kom op de wachtlijst →</a>',
     footerColTreat:'Behandelingen', footerColClinic:'Kliniek', footerColFollow:'Volg ons',
     footerJournal:'Journal — binnenkort', footerLegal:'© 2026 SkinTech Laser Clinic · Amsterdam', footerLegal2:'Privacybeleid · Algemene voorwaarden · KvK 42039525',
@@ -352,7 +352,7 @@ const T = {
     heroIntro:'For smoother skin, lasting comfort and visibly refined results — with advanced technology, personal attention and a calm clinic experience.',
     heroBook:'Join the waiting list', heroScan:'Free skin scan',
     heroSub:'Advanced technology · Personal skin analysis · Premium clinic experience',
-    stat1:'Treatments', stat2:'Skin types treated', stat3:'Specialist per client',
+    stat1:'Treatments', stat2:'Skin types', stat3:'Specialist per client',
     footerCta:'Opening in the <i>second quarter of 2027</i> — <a href="#" data-book>join the waiting list →</a>',
     footerColTreat:'Treatments', footerColClinic:'Clinic', footerColFollow:'Follow',
     footerJournal:'Journal — coming soon', footerLegal:'© 2026 SkinTech Laser Clinic · Amsterdam', footerLegal2:'Privacy policy · Terms · KvK 42039525',
@@ -374,10 +374,10 @@ function t(key) { return (T[currentLang] || T.nl)[key] || key; }
 const SERVICES_EN = [
   { id:'laser', num:'01', name:'Laser Hair Removal', italic:'Removal', nav:'Laser Hair Removal', duration:'30–60 min', sessions:'6–8 sessions',
     img:'/assets/service-laser.webp',
-    blurb:'Precision laser treatment for long-term hair reduction, safe for all skin types.',
-    desc:'Our GentleMax Pro Plus protocol delivers lasting hair reduction with minimal discomfort. Calibrated to your skin type for visible results from the first sessions.',
-    forWho:'Anyone seeking long-term hair reduction with little upkeep — suitable for Fitzpatrick skin types I–VI.',
-    benefits:['Visible reduction from the first sessions','Comfortable thanks to integrated cooling','Safe for all skin tones including darker ones','Re-calibrated at every session'],
+    blurb:'Laser hair removal for long-term hair reduction, with settings matched to your skin type.',
+    desc:'We work with the GentleMax Pro Plus by Candela, a laser with two wavelengths. Laser hair removal reduces hair growth over a course of sessions; how much differs from person to person.',
+    forWho:'Anyone seeking long-term hair reduction with little upkeep. According to Candela, the GentleMax Pro Plus can be used on skin types I to VI. Whether it suits your skin and hair is assessed in the consultation.',
+    benefits:['Long-term hair reduction over a course of sessions','Comfortable thanks to integrated cooling','Two lasers in one device, for lighter and darker skin','Re-calibrated at every session'],
     expect:'A brief consultation and patch test, followed by a treatment that feels like a warm pulse against cool air.',
     pricing:[
       {label:'Upper lip / chin / underarms', value:'From €35'},
@@ -544,21 +544,21 @@ const TECH_EN = [
     p1:'The core of our Glow Facial. According to Candela, the Glacē combines hydrodermabrasion with a cupping massage and LED light: a tip exfoliates the skin while serums flow over it, followed by a massage and a calming finish.',
     p2:'Candela describes the treatment as suitable for many skin types, with little to no downtime. It is care: the Glacē is not intended to treat skin conditions.'
   },
-  { id:'ionto', name:'IONTO Beauty Tower + Peel Sono', sub:'Professional multi-modality station', type:'Facial support', region:'Face', tones:'All skin types',
+  { id:'ionto', name:'IONTO Beauty Tower + Peel Sono', sub:'Professional multi-modality station', type:'Facial support', region:'Face', tones:'',
     p1:'Our treatment tower combines vapour, galvanic and high-frequency currents, Peel Sono ultrasound and microdermabrasion in one clinical-grade unit. It forms the backbone of every facial we deliver.',
     p2:'It is, simply put, the quiet workhorse of the treatment room. The skin receives exactly what it needs, without over-treatment.'
   },
-  { id:'scanner', name:'Sylton Observ 520x', sub:'Multi-spectrum skin analysis', type:'Consultation', region:'Face', tones:'All skin types',
+  { id:'scanner', name:'Sylton Observ 520x', sub:'Multi-spectrum skin analysis', type:'Consultation', region:'Face', tones:'',
     p1:"Our skin scanner photographs your face in different kinds of light and shows pigmentation, redness and texture. It's the starting point of every considered treatment plan — and a baseline we return to over time.",
-    p2:'Your skin, measured — not estimated.'
+    p2:'Your skin, photographed in different kinds of light.'
   },
 ];
 
 const FAQS_EN = [
   { q:'How many laser hair removal sessions will I need?', a:'Most people need 6 to 8 sessions, spaced 4–6 weeks apart for the face and 6–8 weeks for the body. Hair grows in cycles and the laser only targets hair in the active growth phase — patience is part of the protocol. One or two maintenance sessions per year sustain results.' },
-  { q:'Is the treatment suitable for my skin type?', a:'Yes. The GentleMax Pro Plus is calibrated for Fitzpatrick skin types I through VI, including darker and reactive skin. Every session begins with a skin reading and a customised setting — we do not use a single default protocol.' },
+  { q:'Is the treatment suitable for my skin type?', a:'According to Candela, the GentleMax Pro Plus can be used on skin types I to VI. Whether it suits your skin and hair is assessed in the consultation, and the settings are chosen per session.' },
   { q:'Will I feel much during treatment?', a:'Laser is typically described as a warm elastic snap, softened by integrated cooling. Facials are calming or refreshingly cool. Numbing cream is not usually needed, and we pause at any point you ask.' },
-  { q:'How do I prepare for my first session?', a:"Avoid direct sun and self-tanner for two weeks, do not wax or epilate for four weeks, and shave the zone 24 hours before your appointment. Come with clean skin — no cream or deodorant on the area. You'll receive a full pre-care guide when you book." },
+  { q:'How do I prepare for my first session?', a:"Avoid direct sun and self-tanner for two weeks, do not wax or epilate for four weeks, and shave the zone 24 hours before your appointment. Come with clean skin — no cream or deodorant on the area. Once booking opens, you receive a full pre-care guide with your appointment." },
   { q:'What does aftercare look like?', a:'Expect mild warmth or redness for a few hours. Use SPF 50 for the first week, avoid sauna, intense exercise and hot showers for 24 hours, and leave active ingredients (retinol, acids) aside for 3–5 days. Hydrate generously, inside and out.' },
   { q:"What's the difference between Deep Cleansing and Glacē Glow?", a:'Deep Cleansing is a clarifying reset built around extractions and rebalancing — ideal when skin feels congested or reactive. Glacē Glow is a treatment with the Glacē by Candela: cleansing, exfoliating and hydrating, with a cupping massage and LED light. You can also alternate between the two, for example each season.' },
   { q:'Do I need a consultation before treatment?', a:'Yes — every new client begins with a skin scan and consultation. We read your skin, understand your goals and write a plan. The skin scan is always free and completely no-obligation.' },
