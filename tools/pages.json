@@ -100,6 +100,16 @@
   "article": null
  },
  {
+  "file": "journal/hoeveel-sessies-laserontharing.html",
+  "url": "https://skintechclinic.nl/journal/hoeveel-sessies-laserontharing",
+  "title": "Hoeveel sessies laserontharing heb je nodig? | SkinTech",
+  "name": "Hoeveel sessies laserontharing heb je nodig, en waarom zit er tijd tussen?",
+  "desc": "De bronnen noemen twee tot acht behandelingen, met vier tot acht weken ertussen. Waarom het een reeks is, waarom je moet wachten en wat je in die weken doet.",
+  "route": "journal",
+  "lang": "nl",
+  "article": "hoeveel-sessies-laserontharing"
+ },
+ {
   "file": "journal/is-laserontharing-blijvend.html",
   "url": "https://skintechclinic.nl/journal/is-laserontharing-blijvend",
   "title": "Is laserontharing blijvend? | SkinTech Laser Clinic",
@@ -298,6 +308,16 @@
   "route": "terms",
   "lang": "en",
   "article": null
+ },
+ {
+  "file": "en/journal/hoeveel-sessies-laserontharing.html",
+  "url": "https://skintechclinic.nl/en/journal/hoeveel-sessies-laserontharing",
+  "title": "How many laser hair removal sessions? | SkinTech Laser Clinic",
+  "name": "How many laser hair removal sessions do you need, and why the gaps?",
+  "desc": "The sources name two to eight treatments, four to eight weeks apart. Why it is a series, why you have to wait and what to do in those weeks.",
+  "route": "journal",
+  "lang": "en",
+  "article": "hoeveel-sessies-laserontharing"
  },
  {
   "file": "en/journal/is-laserontharing-blijvend.html",

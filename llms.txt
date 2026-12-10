@@ -16,6 +16,7 @@ The site is in Dutch (default) and English (addresses under /en). Contact: info@
 - [Contact and waiting list](https://skintechclinic.nl/en/contact): Tell us a little about your skin and your goals. We open in the second quarter of 2027 and will answer your question by email.
 
 ## Journal (English)
+- [How many laser hair removal sessions do you need, and why the gaps?](https://skintechclinic.nl/en/journal/hoeveel-sessies-laserontharing): The sources name two to eight treatments, four to eight weeks apart. Why it is a series, why you have to wait and what to do in those weeks.
 - [Is laser hair removal permanent? The honest answer](https://skintechclinic.nl/en/journal/is-laserontharing-blijvend): Laser can clearly reduce hair growth for a long time. Nobody can promise that every hair stays away for good. What the sources say.
 - [Laser hair removal: everything you need to know before your first session](https://skintechclinic.nl/en/journal/laser-guide): From preparation to aftercare — a complete overview of what to expect from laser hair removal with the GentleMax Pro Plus.
 - [Skin type I to VI: why it matters for your treatment](https://skintechclinic.nl/en/journal/skin-types): Not every skin responds the same way. We explain why your skin type decides how a laser is set.
@@ -38,6 +39,7 @@ The site is in Dutch (default) and English (addresses under /en). Contact: info@
 - [Contact en wachtlijst](https://skintechclinic.nl/contact): Vertel ons iets over jouw huid en doelen. We openen in het tweede kwartaal van 2027 en beantwoorden je vraag per e-mail.
 
 ## Journal (Nederlands)
+- [Hoeveel sessies laserontharing heb je nodig, en waarom zit er tijd tussen?](https://skintechclinic.nl/journal/hoeveel-sessies-laserontharing): De bronnen noemen twee tot acht behandelingen, met vier tot acht weken ertussen. Waarom het een reeks is, waarom je moet wachten en wat je in die weken doet.
 - [Is laserontharing blijvend? Het eerlijke antwoord](https://skintechclinic.nl/journal/is-laserontharing-blijvend): Laser kan haargroei voor lange tijd duidelijk verminderen. Dat elk haartje voorgoed wegblijft, kan niemand beloven. Wat de bronnen erover zeggen.
 - [Laserontharing: alles wat je moet weten voor je eerste sessie](https://skintechclinic.nl/journal/laser-guide): Van voorbereiding tot nazorg — een compleet overzicht van wat je kunt verwachten bij laserontharing met de GentleMax Pro Plus.
 - [Huidtype I t/m VI: waarom het uitmaakt voor jouw behandeling](https://skintechclinic.nl/journal/skin-types): Niet elke huid reageert hetzelfde. We leggen uit waarom je huidtype bepaalt hoe een laser wordt ingesteld.

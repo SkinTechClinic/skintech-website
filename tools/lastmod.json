@@ -24,8 +24,8 @@
   "date": "2026-12-08"
  },
  "journal.html": {
-  "hash": "d9fc9632e3fb788c",
-  "date": "2026-12-03"
+  "hash": "7aecb316baded865",
+  "date": "2026-12-10"
  },
  "contact.html": {
   "hash": "e844c4d6296e22bc",
@@ -100,8 +100,8 @@
   "date": "2026-12-08"
  },
  "en/journal.html": {
-  "hash": "0cec1f333cba4c75",
-  "date": "2026-12-03"
+  "hash": "e49e3a09d4513491",
+  "date": "2026-12-10"
  },
  "en/contact.html": {
   "hash": "b81d061d19be5f8b",
@@ -158,5 +158,13 @@
  "en/journal/is-laserontharing-blijvend.html": {
   "hash": "adbb4e424e900932",
   "date": "2026-12-03"
+ },
+ "journal/hoeveel-sessies-laserontharing.html": {
+  "hash": "117f2cbd4e48f409",
+  "date": "2026-12-10"
+ },
+ "en/journal/hoeveel-sessies-laserontharing.html": {
+  "hash": "fedc80fc780343eb",
+  "date": "2026-12-10"
  }
 }

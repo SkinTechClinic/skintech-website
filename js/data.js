@@ -587,6 +587,14 @@ function techIllus(id, name) {
 
 
 const ARTICLES = [
+  { id:'hoeveel-sessies-laserontharing', cat:'Behandelingen', catEn:'Treatments', date:'2026-12-10',
+    titleNl:'Hoeveel sessies laserontharing heb je nodig, en waarom zit er tijd tussen?',
+    titleEn:'How many laser hair removal sessions do you need, and why the gaps?',
+    seoNl:'Hoeveel sessies laserontharing heb je nodig?', seoEn:'How many laser hair removal sessions?',
+    excerptNl:'De bronnen noemen twee tot acht behandelingen, met vier tot acht weken ertussen. Waarom het een reeks is, waarom je moet wachten en wat je in die weken doet.',
+    excerptEn:'The sources name two to eight treatments, four to eight weeks apart. Why it is a series, why you have to wait and what to do in those weeks.',
+    img:'/assets/journal-hoeveel-sessies-laserontharing.webp',
+  },
   { id:'is-laserontharing-blijvend', cat:'Behandelingen', catEn:'Treatments', date:'2026-12-03',
     titleNl:'Is laserontharing blijvend? Het eerlijke antwoord',
     titleEn:'Is laser hair removal permanent? The honest answer',
@@ -674,7 +682,7 @@ function loadArticleContent() {
   if (_articlesLoaded) return Promise.resolve();
   return new Promise(function(resolve) {
     var s = document.createElement('script');
-    s.src = '/js/articles-content.min.js?v=67c5fa81';
+    s.src = '/js/articles-content.min.js?v=44535771';
     s.onload = function() { _articlesLoaded = true; resolve(); };
     s.onerror = function() { _articlesLoaded = true; resolve(); };
     document.head.appendChild(s);

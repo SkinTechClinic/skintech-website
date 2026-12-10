@@ -1,5 +1,185 @@
 ARTICLE_CONTENT = {
 // ============================================================
+// HOW MANY SESSIONS, AND WHY THE GAPS? (10 December 2026)
+// ============================================================
+'hoeveel-sessies-laserontharing': {
+bodyNl: `
+<p>Wie zich in laserontharing verdiept, komt al snel twee getallen tegen: het aantal sessies en het aantal weken ertussen. Die getallen verschillen per kliniek en per bron. Dat is geen slordigheid. Het zegt iets over hoe haar groeit.</p>
+
+<h3>Het korte antwoord</h3>
+
+<p>Laserontharing is een reeks, geen eenmalige afspraak. De bronnen die wij voor dit artikel hebben nagelezen, noemen samen twee tot acht behandelingen, met meestal vier tot acht weken ertussen. Wij gaan in onze planning uit van zes tot acht sessies. Hoeveel het er bij jou worden, hangt af van je haar, je huid en het gebied dat wordt behandeld. Vooraf blijft dat een schatting.</p>
+
+<h3>Waarom één keer niet genoeg is</h3>
+
+<p>Een haar groeit niet aan één stuk door. Elk haarzakje doorloopt steeds dezelfde cyclus: een groeifase, een korte overgangsfase en een rustfase. De laser werkt alleen goed op een haarzakje dat op dat moment in de groeifase zit, de anagene fase. Op dezelfde plek zitten haarzakjes in verschillende fasen. Eén behandeling bereikt dus maar een deel ervan.</p>
+
+<p>Zo leggen de Cleveland Clinic en de Amerikaanse vereniging voor lasergeneeskunde (ASLMS) het uit. De ASLMS schrijft erbij dat het aandeel haren in de groeifase per lichaamsdeel verschilt. Eén laserbehandeling maakt je nooit helemaal haarvrij, zei dermatoloog Petra Dikrama van het Erasmus MC bij het consumentenprogramma Kassa, juist omdat niet alle haren tegelijk in dezelfde fase zitten.</p>
+
+<h3>Hoeveel sessies noemen de bronnen?</h3>
+
+<ul>
+<li><strong>NVDV</strong>, de Nederlandse vereniging van dermatologen: na 3 tot 5 behandelingen is de haargroei meestal met ongeveer 50 tot 60% verminderd. Vaker behandelen kan het resultaat verder verbeteren.</li>
+<li><strong>Jeroen Bosch Ziekenhuis</strong>: meestal 5 tot 7 behandelingen.</li>
+<li><strong>AAD</strong>, de Amerikaanse vereniging van dermatologen: de meeste mensen hebben 2 tot 6 behandelingen nodig.</li>
+<li><strong>Mayo Clinic</strong>: de meeste mensen 4 tot 8.</li>
+<li><strong>Cleveland Clinic</strong>: ongeveer 6, waarschijnlijk 6 tot 8.</li>
+<li><strong>Europese richtlijn</strong> van de European Society for Laser Dermatology (2005): 3 tot 8.</li>
+<li><strong>North Bristol NHS Trust</strong>, een Britse ziekenhuisorganisatie met een eigen lasercentrum: 4 tot 6 als eerste reeks.</li>
+</ul>
+
+<p>De getallen lopen uiteen, en dat is te verklaren. De bronnen meten niet hetzelfde: de NVDV beschrijft wat er na drie tot vijf keer is bereikt, niet wanneer je klaar bent. En het aantal hangt af van wie er wordt behandeld. Volgens de NVDV zijn er meer behandelingen nodig naarmate de huid donkerder is en de haren lichter en dunner zijn.</p>
+
+<p>Wij gaan in onze planning uit van zes tot acht sessies. Dat is de bovenkant van wat de bronnen noemen. Bij jou kunnen het er minder zijn, of meer.</p>
+
+<h3>Waarom er weken tussen zitten</h3>
+
+<p>Na een behandeling gebeurt er eerst iets wat op teruggroei lijkt. De behandelde haren vallen niet meteen uit. Dat gebeurt in de dagen en weken erna, schrijven de Mayo Clinic en het Jeroen Bosch Ziekenhuis. De Europese richtlijn waarschuwt dat mensen dat uitvallen soms voor teruggroei aanzien.</p>
+
+<p>Daarna is het een tijd rustig. De haarzakjes die tijdens de behandeling niet in de groeifase zaten, zijn niet of minder goed geraakt. Zij beginnen later aan een nieuwe groeifase. Een volgende sessie heeft pas zin als die volgende lichting er is. Volgens de Cleveland Clinic is de tussenpoos daarvoor bedoeld: zo worden meer haren in verschillende fasen meegenomen.</p>
+
+<h3>Hoeveel weken dan?</h3>
+
+<ul>
+<li><strong>AAD</strong>: ongeveer eens per 4 tot 6 weken.</li>
+<li><strong>Cleveland Clinic</strong>: meestal 6 tot 8 weken.</li>
+<li><strong>Europese richtlijn en ASLMS</strong>: 4 tot 8 weken.</li>
+</ul>
+
+<p>Eén juist getal bestaat niet. Een overzichtsartikel uit 2008 stelde vast dat behandelaars onderling flink verschillen in de tussenpozen die ze aanhouden. De AAD schrijft dat de behandelend dermatoloog bepaalt wanneer een volgende behandeling veilig is.</p>
+
+<p>Wij gaan uit van 4 tot 6 weken voor het gezicht en 6 tot 8 weken voor het lichaam. Dat valt binnen de marge van de richtlijn. Wat bij jou past, bespreken we bij de intake.</p>
+
+<h3>Wat je tussen twee sessies doet</h3>
+
+<ul>
+<li><strong>Scheren mag, uittrekken niet.</strong> Epileren en harsen halen de haar met wortel en al weg. Daarmee verdwijnt precies het doelwit van de laser, legt de ASLMS uit. De NVDV schrijft dat epileren of uittrekken tijdens een laserbehandeling het effect vermindert. Het Jeroen Bosch Ziekenhuis houdt het kort: tijdens de behandelreeks mag je alleen scheren.</li>
+<li><strong>Bescherm je huid tegen de zon.</strong> De NVDV raadt aan de huid goed te beschermen vanaf zes weken voor tot twaalf weken na een behandeling, met kleding of een zonnebrandcrème met factor 50. Soms is het volgens de NVDV beter om niet in de zomer te behandelen.</li>
+</ul>
+
+<h3>Hoe lang ben je bezig?</h3>
+
+<p>Reken het even uit. Zes tot acht sessies met 4 tot 6 weken ertussen, zoals bij het gezicht: dan duurt een reeks ongeveer vijf tot tien maanden. Met 6 tot 8 weken ertussen, zoals bij benen of rug, is dat ongeveer zeven maanden tot ruim een jaar. Tel daar de weken bij op waarin je op de zon moet letten, en je ziet dat een reeks al snel een zomer raakt. Houd daar bij het plannen rekening mee.</p>
+
+<h3>En na de reeks?</h3>
+
+<p>Daarna is het niet per se klaar. De AAD en de Mayo Clinic schrijven dat af en toe een onderhoudsbehandeling nodig kan zijn. North Bristol NHS Trust schrijft dat veel mensen na de eerste reeks één of twee keer per jaar terugkomen. Volgens de ASLMS moet je zelfs op periodiek onderhoud rekenen: het lichaam kan nieuwe haren blijven aanmaken, en hormonale veranderingen zoals een zwangerschap kunnen nieuwe groei op gang brengen.</p>
+
+<p>Wat je van het resultaat zelf mag verwachten, lees je in <a href="/journal/is-laserontharing-blijvend">Is laserontharing blijvend?</a></p>
+
+<h3>Hoe wij het plannen</h3>
+
+<p>SkinTech opent in het tweede kwartaal van 2027 in Amsterdam. Aan een eerste laserbehandeling gaat bij ons straks altijd een intake met huidanalyse vooraf. Daar bespreken we hoeveel sessies en welke tussenpozen bij jouw huid, haar en behandelgebied passen. We gaan uit van zes tot acht sessies, met 4 tot 6 weken ertussen voor het gezicht en 6 tot 8 weken voor het lichaam, en daarna één of twee onderhoudsbehandelingen per jaar. Een aantal beloven we niet. Het blijft een schatting.</p>
+
+<p>Tot de opening kun je je op de <a href="/contact">wachtlijst</a> zetten. Dan hoor je als eerste wanneer je een afspraak kunt maken.</p>
+
+<h3>Bronnen</h3>
+
+<ul>
+<li>Nederlandse Vereniging voor Dermatologie en Venereologie (NVDV), patiëntenfolder <a href="https://nvdv.nl/folders/laserbehandeling-met-een-ontharingslaser" target="_blank" rel="noopener">Laserbehandeling met een ontharingslaser</a>.</li>
+<li>Jeroen Bosch Ziekenhuis, patiënteninformatie <a href="https://www.jeroenboschziekenhuis.nl/behandelingen/laserontharen/pdf" target="_blank" rel="noopener">Laserontharen</a>.</li>
+<li>Kassa (BNNVARA), <a href="https://www.bnnvara.nl/kassa/artikelen/scheren-laseren-of-waxen-tien-feiten-en-fabels-over-ontharen" target="_blank" rel="noopener">Scheren, laseren of waxen? Tien feiten en fabels over ontharen</a>, 24 maart 2023.</li>
+<li>American Academy of Dermatology (AAD), <a href="https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs" target="_blank" rel="noopener">Laser hair removal: FAQs</a>.</li>
+<li>Mayo Clinic, <a href="https://www.mayoclinic.org/tests-procedures/laser-hair-removal/about/pac-20394555" target="_blank" rel="noopener">Laser hair removal</a>.</li>
+<li>Cleveland Clinic, <a href="https://my.clevelandclinic.org/health/treatments/21757-laser-hair-removal" target="_blank" rel="noopener">Laser Hair Removal</a>.</li>
+<li>American Society for Laser Medicine and Surgery (ASLMS), <a href="https://www.aslms.org/for-the-public/treatments-using-lasers-and-energy-based-devices/laser-hair-removal" target="_blank" rel="noopener">Laser Hair Removal</a>, bijgewerkt op 9 oktober 2024.</li>
+<li>North Bristol NHS Trust, Bristol Laser Centre, <a href="https://www.nbt.nhs.uk/bristol-laser-centre/laser-treatments/hair-removal" target="_blank" rel="noopener">Hair removal</a>.</li>
+<li>Drosner M, Adatto M. Photo-epilation: guidelines for care from the European Society for Laser Dermatology (ESLD). Journal of Cosmetic and Laser Therapy 2005;7(1):33-38. <a href="https://doi.org/10.1080/14764170410003002" target="_blank" rel="noopener">doi:10.1080/14764170410003002</a></li>
+<li>Casey AS, Goldberg D. Guidelines for laser hair removal. Journal of Cosmetic and Laser Therapy 2008;10(1):24-33. <a href="https://doi.org/10.1080/14764170701817049" target="_blank" rel="noopener">doi:10.1080/14764170701817049</a></li>
+</ul>
+
+<p><em>Dit artikel geeft algemene informatie en vervangt geen persoonlijk advies. Bronnen geraadpleegd in december 2026. Foto: PNW Production via Pexels.</em></p>
+`,
+bodyEn: `
+<p>Anyone who looks into laser hair removal soon meets two numbers: how many sessions, and how many weeks between them. Those numbers differ from clinic to clinic and from source to source. That is not carelessness. It says something about how hair grows.</p>
+
+<h3>The short answer</h3>
+
+<p>Laser hair removal is a series, not a single appointment. The sources we read for this article name two to eight treatments between them, usually four to eight weeks apart. In our own planning we assume six to eight sessions. How many you will need depends on your hair, your skin and the area being treated. Beforehand it remains an estimate.</p>
+
+<h3>Why once is not enough</h3>
+
+<p>A hair does not grow without a break. Every follicle keeps going through the same cycle: a growth phase, a short transition phase and a resting phase. The laser only works well on a follicle that is in its growth phase at that moment, the anagen phase. In the same patch of skin, follicles are in different phases. One treatment therefore reaches only some of them.</p>
+
+<p>That is how the Cleveland Clinic and the American Society for Laser Medicine and Surgery (ASLMS) explain it. The ASLMS adds that the share of hairs in the growth phase differs from one part of the body to another. One laser treatment never leaves you completely hair-free, dermatologist Petra Dikrama of Erasmus MC said on the Dutch consumer programme Kassa, precisely because not all hairs are in the same phase at once.</p>
+
+<h3>How many sessions do the sources name?</h3>
+
+<ul>
+<li><strong>NVDV</strong>, the Dutch society of dermatologists: after 3 to 5 treatments, hair growth is usually reduced by about 50 to 60%. More treatments can improve the result further.</li>
+<li><strong>Jeroen Bosch Ziekenhuis</strong>, a Dutch hospital: usually 5 to 7 treatments.</li>
+<li><strong>AAD</strong>, the American Academy of Dermatology: most people need 2 to 6 treatments.</li>
+<li><strong>Mayo Clinic</strong>: most people 4 to 8.</li>
+<li><strong>Cleveland Clinic</strong>: about 6, probably 6 to 8.</li>
+<li><strong>European guideline</strong> of the European Society for Laser Dermatology (2005): 3 to 8.</li>
+<li><strong>North Bristol NHS Trust</strong>, a British hospital trust with its own laser centre: 4 to 6 as a first course.</li>
+</ul>
+
+<p>The numbers vary, and there is a reason. The sources do not measure the same thing: the NVDV describes what has been achieved after three to five treatments, not when you are finished. And the number depends on who is being treated. According to the NVDV, more treatments are needed the darker the skin and the lighter and finer the hair.</p>
+
+<p>In our own planning we assume six to eight sessions. That is the upper end of what the sources name. For you it may be fewer, or more.</p>
+
+<h3>Why there are weeks in between</h3>
+
+<p>After a treatment, something happens first that looks like regrowth. The treated hairs do not fall out straight away. That happens in the days and weeks that follow, write the Mayo Clinic and Jeroen Bosch Ziekenhuis. The European guideline warns that people sometimes mistake this shedding for regrowth.</p>
+
+<p>After that it is quiet for a while. The follicles that were not in their growth phase during the treatment were not affected, or less so. They start a new growth phase later. A next session only makes sense once that next batch is there. According to the Cleveland Clinic that is what the interval is for: it lets the treatment catch more hairs in different phases.</p>
+
+<h3>So how many weeks?</h3>
+
+<ul>
+<li><strong>AAD</strong>: about once every 4 to 6 weeks.</li>
+<li><strong>Cleveland Clinic</strong>: usually 6 to 8 weeks.</li>
+<li><strong>European guideline and ASLMS</strong>: 4 to 8 weeks.</li>
+</ul>
+
+<p>There is no single correct number. A review article from 2008 found that practitioners differ considerably in the intervals they keep. The AAD writes that the treating dermatologist decides when a next treatment is safe.</p>
+
+<p>We assume 4 to 6 weeks for the face and 6 to 8 weeks for the body. That is within the range of the guideline. What suits you is something we discuss at the intake.</p>
+
+<h3>What you do between two sessions</h3>
+
+<ul>
+<li><strong>Shaving is fine, pulling hairs out is not.</strong> Epilating and waxing remove the hair, root and all. That takes away exactly what the laser aims at, the ASLMS explains. The NVDV writes that epilating or plucking during a course of laser treatment reduces the effect. Jeroen Bosch Ziekenhuis keeps it short: during the course you may only shave.</li>
+<li><strong>Protect your skin from the sun.</strong> The NVDV advises protecting the skin well from six weeks before until twelve weeks after a treatment, with clothing or a sunscreen with factor 50. According to the NVDV it is sometimes better not to treat in summer.</li>
+</ul>
+
+<h3>How long does it take?</h3>
+
+<p>Do the sum. Six to eight sessions with 4 to 6 weeks in between, as for the face: a course then takes about five to ten months. With 6 to 8 weeks in between, as for legs or back, that is about seven months to just over a year. Add the weeks in which you have to watch the sun, and you can see that a course soon touches a summer. Keep that in mind when you plan.</p>
+
+<h3>And after the course?</h3>
+
+<p>After that it is not necessarily over. The AAD and the Mayo Clinic write that an occasional maintenance treatment may be needed. North Bristol NHS Trust writes that many people come back once or twice a year after the first course. The ASLMS goes further and says periodic maintenance is to be expected: the body can keep producing new hairs, and hormonal changes such as a pregnancy can start new growth.</p>
+
+<p>What you can expect of the result itself is covered in <a href="/en/journal/is-laserontharing-blijvend">Is laser hair removal permanent?</a></p>
+
+<h3>How we plan it</h3>
+
+<p>SkinTech opens in Amsterdam in the second quarter of 2027. With us, a first laser treatment will always be preceded by an intake with a skin analysis. There we discuss how many sessions and which intervals suit your skin, your hair and the area to be treated. We assume six to eight sessions, with 4 to 6 weeks in between for the face and 6 to 8 weeks for the body, and after that one or two maintenance treatments a year. We do not promise a number. It remains an estimate.</p>
+
+<p>Until we open you can join the <a href="/en/contact">waiting list</a>. You will then be the first to hear when you can make an appointment.</p>
+
+<h3>Sources</h3>
+
+<ul>
+<li>Dutch Society for Dermatology and Venereology (NVDV), patient leaflet <a href="https://nvdv.nl/folders/laserbehandeling-met-een-ontharingslaser" target="_blank" rel="noopener">Laserbehandeling met een ontharingslaser</a> (in Dutch).</li>
+<li>Jeroen Bosch Ziekenhuis, patient information <a href="https://www.jeroenboschziekenhuis.nl/behandelingen/laserontharen/pdf" target="_blank" rel="noopener">Laserontharen</a> (in Dutch).</li>
+<li>Kassa (BNNVARA), <a href="https://www.bnnvara.nl/kassa/artikelen/scheren-laseren-of-waxen-tien-feiten-en-fabels-over-ontharen" target="_blank" rel="noopener">Scheren, laseren of waxen? Tien feiten en fabels over ontharen</a>, 24 March 2023 (in Dutch).</li>
+<li>American Academy of Dermatology (AAD), <a href="https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs" target="_blank" rel="noopener">Laser hair removal: FAQs</a>.</li>
+<li>Mayo Clinic, <a href="https://www.mayoclinic.org/tests-procedures/laser-hair-removal/about/pac-20394555" target="_blank" rel="noopener">Laser hair removal</a>.</li>
+<li>Cleveland Clinic, <a href="https://my.clevelandclinic.org/health/treatments/21757-laser-hair-removal" target="_blank" rel="noopener">Laser Hair Removal</a>.</li>
+<li>American Society for Laser Medicine and Surgery (ASLMS), <a href="https://www.aslms.org/for-the-public/treatments-using-lasers-and-energy-based-devices/laser-hair-removal" target="_blank" rel="noopener">Laser Hair Removal</a>, updated 9 October 2024.</li>
+<li>North Bristol NHS Trust, Bristol Laser Centre, <a href="https://www.nbt.nhs.uk/bristol-laser-centre/laser-treatments/hair-removal" target="_blank" rel="noopener">Hair removal</a>.</li>
+<li>Drosner M, Adatto M. Photo-epilation: guidelines for care from the European Society for Laser Dermatology (ESLD). Journal of Cosmetic and Laser Therapy 2005;7(1):33-38. <a href="https://doi.org/10.1080/14764170410003002" target="_blank" rel="noopener">doi:10.1080/14764170410003002</a></li>
+<li>Casey AS, Goldberg D. Guidelines for laser hair removal. Journal of Cosmetic and Laser Therapy 2008;10(1):24-33. <a href="https://doi.org/10.1080/14764170701817049" target="_blank" rel="noopener">doi:10.1080/14764170701817049</a></li>
+</ul>
+
+<p><em>This article gives general information and does not replace personal advice. Sources consulted in December 2026. Photo: PNW Production via Pexels.</em></p>
+`
+},
+
+// ============================================================
 // IS LASER HAIR REMOVAL PERMANENT? (3 December 2026)
 // ============================================================
 'is-laserontharing-blijvend': {
