@@ -24,8 +24,8 @@
   "date": "2026-12-08"
  },
  "journal.html": {
-  "hash": "7aecb316baded865",
-  "date": "2026-12-10"
+  "hash": "c9ecbddc0df28fbb",
+  "date": "2026-12-27"
  },
  "contact.html": {
   "hash": "e844c4d6296e22bc",
@@ -100,8 +100,8 @@
   "date": "2026-12-08"
  },
  "en/journal.html": {
-  "hash": "e49e3a09d4513491",
-  "date": "2026-12-10"
+  "hash": "edffd3dbf3f0415e",
+  "date": "2026-12-27"
  },
  "en/contact.html": {
   "hash": "b81d061d19be5f8b",
@@ -166,5 +166,13 @@
  "en/journal/hoeveel-sessies-laserontharing.html": {
   "hash": "fedc80fc780343eb",
   "date": "2026-12-10"
+ },
+ "journal/scheren-harsen-of-laseren.html": {
+  "hash": "5d56484e9b99f97f",
+  "date": "2026-12-27"
+ },
+ "en/journal/scheren-harsen-of-laseren.html": {
+  "hash": "87e0431342126ed8",
+  "date": "2026-12-27"
  }
 }

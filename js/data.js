@@ -587,6 +587,14 @@ function techIllus(id, name) {
 
 
 const ARTICLES = [
+  { id:'scheren-harsen-of-laseren', cat:'Behandelingen', catEn:'Treatments', date:'2026-12-27',
+    titleNl:'Scheren, harsen of laseren: wat past bij jou?',
+    titleEn:'Shaving, waxing or laser: which suits you?',
+    seoNl:'Scheren, harsen of laseren? De verschillen', seoEn:'Shaving, waxing or laser? The differences',
+    excerptNl:'Hoe lang blijft je huid glad, wat voel je en bij welk haar werkt het? Scheren, harsen en laseren naast elkaar, met wat er bij jou past.',
+    excerptEn:'How long your skin stays smooth, what you feel and which hair it works on: shaving, waxing and laser side by side, and which one suits you.',
+    img:'/assets/journal-scheren-harsen-of-laseren.webp',
+  },
   { id:'hoeveel-sessies-laserontharing', cat:'Behandelingen', catEn:'Treatments', date:'2026-12-10',
     titleNl:'Hoeveel sessies laserontharing heb je nodig, en waarom zit er tijd tussen?',
     titleEn:'How many laser hair removal sessions do you need, and why the gaps?',
@@ -682,7 +690,7 @@ function loadArticleContent() {
   if (_articlesLoaded) return Promise.resolve();
   return new Promise(function(resolve) {
     var s = document.createElement('script');
-    s.src = '/js/articles-content.min.js?v=44535771';
+    s.src = '/js/articles-content.min.js?v=bb9d49c0';
     s.onload = function() { _articlesLoaded = true; resolve(); };
     s.onerror = function() { _articlesLoaded = true; resolve(); };
     document.head.appendChild(s);

@@ -100,6 +100,16 @@
   "article": null
  },
  {
+  "file": "journal/scheren-harsen-of-laseren.html",
+  "url": "https://skintechclinic.nl/journal/scheren-harsen-of-laseren",
+  "title": "Scheren, harsen of laseren? De verschillen | SkinTech",
+  "name": "Scheren, harsen of laseren: wat past bij jou?",
+  "desc": "Hoe lang blijft je huid glad, wat voel je en bij welk haar werkt het? Scheren, harsen en laseren naast elkaar, met wat er bij jou past.",
+  "route": "journal",
+  "lang": "nl",
+  "article": "scheren-harsen-of-laseren"
+ },
+ {
   "file": "journal/hoeveel-sessies-laserontharing.html",
   "url": "https://skintechclinic.nl/journal/hoeveel-sessies-laserontharing",
   "title": "Hoeveel sessies laserontharing heb je nodig? | SkinTech",
@@ -308,6 +318,16 @@
   "route": "terms",
   "lang": "en",
   "article": null
+ },
+ {
+  "file": "en/journal/scheren-harsen-of-laseren.html",
+  "url": "https://skintechclinic.nl/en/journal/scheren-harsen-of-laseren",
+  "title": "Shaving, waxing or laser? The differences | SkinTech",
+  "name": "Shaving, waxing or laser: which suits you?",
+  "desc": "How long your skin stays smooth, what you feel and which hair it works on: shaving, waxing and laser side by side, and which one suits you.",
+  "route": "journal",
+  "lang": "en",
+  "article": "scheren-harsen-of-laseren"
  },
  {
   "file": "en/journal/hoeveel-sessies-laserontharing.html",
