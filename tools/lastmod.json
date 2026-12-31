@@ -24,8 +24,8 @@
   "date": "2026-12-08"
  },
  "journal.html": {
-  "hash": "c9ecbddc0df28fbb",
-  "date": "2026-12-27"
+  "hash": "d62939a937b0f30a",
+  "date": "2026-12-31"
  },
  "contact.html": {
   "hash": "e844c4d6296e22bc",
@@ -100,8 +100,8 @@
   "date": "2026-12-08"
  },
  "en/journal.html": {
-  "hash": "fbbe1e1d06f35e8b",
-  "date": "2026-12-28"
+  "hash": "48f1a572d5071763",
+  "date": "2026-12-31"
  },
  "en/contact.html": {
   "hash": "b81d061d19be5f8b",
@@ -174,5 +174,13 @@
  "en/journal/scheren-harsen-of-laseren.html": {
   "hash": "87e0431342126ed8",
   "date": "2026-12-27"
+ },
+ "journal/beste-tijd-laserontharing.html": {
+  "hash": "0af1f157611c774d",
+  "date": "2026-12-31"
+ },
+ "en/journal/beste-tijd-laserontharing.html": {
+  "hash": "ab91ae04de0fece3",
+  "date": "2026-12-31"
  }
 }

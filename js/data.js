@@ -587,6 +587,14 @@ function techIllus(id, name) {
 
 
 const ARTICLES = [
+  { id:'beste-tijd-laserontharing', cat:'Tips', catEn:'Tips', date:'2026-12-31',
+    titleNl:'Is de winter de beste tijd om te beginnen met laserontharing?',
+    titleEn:'Is winter the best time to start laser hair removal?',
+    seoNl:'Laserontharing: is de winter de beste tijd?', seoEn:'Laser hair removal: is winter the best time?',
+    excerptNl:'De winter is handig om met laseren te beginnen, maar een hele reeks past nooit in één winter. Waarom de zon meer telt dan de maand, en hoe je je moment kiest.',
+    excerptEn:'Winter is a handy time to start laser hair removal, but a series never fits into one winter. Why the sun matters more than the month, and how to choose.',
+    img:'/assets/journal-beste-tijd-laserontharing.webp',
+  },
   { id:'scheren-harsen-of-laseren', cat:'Behandelingen', catEn:'Treatments', date:'2026-12-27',
     titleNl:'Scheren, harsen of laseren: wat past bij jou?',
     titleEn:'Shaving, waxing or laser: which suits you?',
@@ -690,7 +698,7 @@ function loadArticleContent() {
   if (_articlesLoaded) return Promise.resolve();
   return new Promise(function(resolve) {
     var s = document.createElement('script');
-    s.src = '/js/articles-content.min.js?v=bb9d49c0';
+    s.src = '/js/articles-content.min.js?v=345ffe09';
     s.onload = function() { _articlesLoaded = true; resolve(); };
     s.onerror = function() { _articlesLoaded = true; resolve(); };
     document.head.appendChild(s);

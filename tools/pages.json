@@ -100,6 +100,16 @@
   "article": null
  },
  {
+  "file": "journal/beste-tijd-laserontharing.html",
+  "url": "https://skintechclinic.nl/journal/beste-tijd-laserontharing",
+  "title": "Laserontharing: is de winter de beste tijd? | SkinTech",
+  "name": "Is de winter de beste tijd om te beginnen met laserontharing?",
+  "desc": "De winter is handig om met laseren te beginnen, maar een hele reeks past nooit in één winter. Waarom de zon meer telt dan de maand, en hoe je je moment kiest.",
+  "route": "journal",
+  "lang": "nl",
+  "article": "beste-tijd-laserontharing"
+ },
+ {
   "file": "journal/scheren-harsen-of-laseren.html",
   "url": "https://skintechclinic.nl/journal/scheren-harsen-of-laseren",
   "title": "Scheren, harsen of laseren? De verschillen | SkinTech",
@@ -318,6 +328,16 @@
   "route": "terms",
   "lang": "en",
   "article": null
+ },
+ {
+  "file": "en/journal/beste-tijd-laserontharing.html",
+  "url": "https://skintechclinic.nl/en/journal/beste-tijd-laserontharing",
+  "title": "Laser hair removal: is winter the best time? | SkinTech",
+  "name": "Is winter the best time to start laser hair removal?",
+  "desc": "Winter is a handy time to start laser hair removal, but a series never fits into one winter. Why the sun matters more than the month, and how to choose.",
+  "route": "journal",
+  "lang": "en",
+  "article": "beste-tijd-laserontharing"
  },
  {
   "file": "en/journal/scheren-harsen-of-laseren.html",

@@ -1,5 +1,180 @@
 ARTICLE_CONTENT = {
 // ============================================================
+// IS WINTER THE BEST TIME TO START? (31 December 2026)
+// ============================================================
+
+'beste-tijd-laserontharing': {
+bodyNl: `
+<p>Wie in de zomer gladde benen wil, hoort vaak het advies om in de winter met laseren te beginnen. Klopt dat? Voor een deel. De winter maakt het makkelijker, maar het seizoen is niet het belangrijkste.</p>
+
+<h3>Het korte antwoord</h3>
+
+<p>De winter is een handige tijd om te beginnen. Je huid is dan meestal niet gebruind en blijft makkelijk uit de zon. De laser zelf werkt in elk seizoen op dezelfde manier. Een hele reeks past ook niet in één winter, dus je krijgt hoe dan ook met het voorjaar en de zomer te maken. Let daarom minder op de maand en meer op je huid: niet gebruind, en wekenlang uit de zon te houden.</p>
+
+<h3>Waarom de zon zo belangrijk is</h3>
+
+<p>Een ontharingslaser richt zich op het pigment in het haar. In een gebruinde huid zit ook meer pigment, en dat vangt een deel van het licht op. Daardoor heb je meer kans op lichte of donkere vlekken. Dat risico stijgt ook als de huid na een behandeling in de zon komt, schrijven de NVDV, de Nederlandse vereniging van dermatologen, en de Mayo Clinic.</p>
+
+<p>Daarom moet de huid voor en na een behandeling uit de zon blijven. Hoe lang, daarover verschillen de bronnen:</p>
+
+<ul>
+<li><strong>Vooraf:</strong> zes weken, volgens de NVDV en het Groene Hart Ziekenhuis in Gouda.</li>
+<li><strong>Achteraf:</strong> drie weken volgens het Jeroen Bosch Ziekenhuis, vier volgens het Groene Hart Ziekenhuis, zes volgens de Mayo Clinic en tot twaalf volgens de NVDV.</li>
+<li><strong>Zonnebank en zelfbruiner:</strong> liever niet. Volgens UCSF, het universitair ziekenhuis van San Francisco, moet ook een kleurtje uit een flesje eerst helemaal weg zijn.</li>
+</ul>
+
+<p>Tussen twee behandelingen zitten vaak vier tot acht weken. Tel je de weken ervoor en erna bij elkaar op, dan gelden de zonregels de hele reeks lang, en niet alleen bij de start.</p>
+
+<h3>Wat de winter makkelijker maakt</h3>
+
+<ul>
+<li><strong>De zon is zwak.</strong> In december en januari komt de zonkracht in Nederland niet boven 1, meldt Weeronline. Bij 1 of 2 is er volgens het KNMI nauwelijks risico op huidschade. Dat verandert snel: vanaf eind maart kan zonkracht 3 voorkomen, schrijft het RIVM, en dan is beschermen nodig.</li>
+<li><strong>Je huid is bedekt.</strong> Onder een trui en een lange broek komt geen zon. Een rode huid na een behandeling valt er ook niet op.</li>
+<li><strong>Je zomerkleur is meestal weg.</strong> Daar hoef je dan niet meer op te wachten.</li>
+</ul>
+
+<p>Ook de Amerikaanse vereniging van plastisch chirurgen (ASPS) noemt het einde van de winter en het begin van het voorjaar een goed moment, omdat de meeste mensen dan nog bleek zijn.</p>
+
+<h3>Wat de winter niet oplost</h3>
+
+<p><strong>Een reeks duurt langer dan een winter.</strong> Het Groene Hart Ziekenhuis rekent gemiddeld op zes tot acht behandelingen, met zes tot acht weken ertussen. Dat is ongeveer zeven maanden tot ruim een jaar. Begin je half januari, dan heb je voor 1 juni drie behandelingen gehad als er acht weken tussen zitten, en vier als het er zes zijn. Volgens de NVDV is de haargroei na drie tot vijf behandelingen meestal met ongeveer 50 tot 60 procent verminderd. In juni kun je dus al minder haar hebben, maar klaar ben je nog niet. De rest van de reeks valt in de zomer.</p>
+
+<p><strong>Een wintervakantie telt mee.</strong> In de Alpen is de zonkracht in februari vaak al 3 en in maart rond de middag ongeveer 6, meldt Weeronline. Op Tenerife is het in de kerstvakantie 4 tot 5 en op Curaçao in januari zelfs 11. Een week zon vlak voor of na een behandeling maakt het voordeel van de winter weer ongedaan.</p>
+
+<p><strong>Dat de laser in de winter beter werkt, is niet aangetoond.</strong> Haar groeit niet het hele jaar even hard. In een Brits onderzoek uit 1991 onder veertien mannen groeide baardhaar het langzaamst in januari en februari en het snelst in juli. Of dat voor een laser iets uitmaakt, weten we niet. Onderzoek dat de resultaten per seizoen vergelijkt, hebben wij niet gevonden.</p>
+
+<h3>Kun je ook in het voorjaar of de zomer beginnen?</h3>
+
+<p>Ja, zolang je huid niet gebruind is en je de plek uit de zon kunt houden. De NVDV schrijft wel dat het soms verstandiger is om niet in de zomer te behandelen. Het verschilt per plek:</p>
+
+<ul>
+<li><strong>Oksels en bikinilijn</strong> zijn meestal bedekt. Daar maakt het seizoen het minst uit, als je op het strand oplet.</li>
+<li><strong>Armen en benen</strong> zijn in de zomer vaak bloot. Kun of wil je ze niet wekenlang bedekken, dan is het najaar een beter moment.</li>
+<li><strong>Het gezicht</strong> is het hele jaar onbedekt. De Mayo Clinic raadt tussen de behandelingen elke dag een zonnebrandcrème met factor 30 of hoger aan.</li>
+</ul>
+
+<p>Kom je net bruin terug van vakantie? Wacht dan tot je kleur helemaal weg is.</p>
+
+<h3>Zo kies je je moment</h3>
+
+<ul>
+<li><strong>Pak je agenda erbij.</strong> Wanneer ben je de komende maanden veel in de zon? Begin niet binnen zes weken na een zonvakantie, en plan er ook geen vlak na een behandeling.</li>
+<li><strong>Reken terug.</strong> Wil je tegen een bepaalde tijd een groot deel van de reeks achter de rug hebben, begin dan een half jaar tot een jaar eerder.</li>
+<li><strong>Stop op tijd met harsen en epileren.</strong> Minstens vier weken van tevoren, volgens de Mayo Clinic en het Groene Hart Ziekenhuis. Scheren mag wel.</li>
+<li><strong>Houd de zonkracht in de gaten.</strong> Vanaf 3 bescherm je de behandelde huid met kleding of een zonnebrandcrème. Het RIVM noemt minimaal factor 30, de NVDV factor 50 rond een laserbehandeling.</li>
+</ul>
+
+<p>Heb je een donkere huid, dan is de kans op vlekken in elk seizoen groter. Daarover gaat <a href="/journal/laser-donkere-huid">Laserontharing bij een donkere huid</a>. Waarom er weken tussen de behandelingen zitten, lees je in <a href="/journal/hoeveel-sessies-laserontharing">Hoeveel sessies laserontharing heb je nodig?</a> En wat je vlak voor en na een behandeling doet, staat in <a href="/journal/prep-aftercare">onze checklist voor voorbereiding en nazorg</a>.</p>
+
+<h3>Hoe wij het doen</h3>
+
+<p>SkinTech opent in het tweede kwartaal van 2027 in Amsterdam. Deze winter beginnen kan bij ons dus nog niet. Aan een eerste laserbehandeling gaat bij ons straks altijd een intake met huidanalyse vooraf. Daar kijken we of je huid gebruind is, welke plek je wilt behandelen en hoeveel zon die krijgt. Soms is het advies dan om te wachten tot het najaar.</p>
+
+<p>Tot de opening kun je je op de <a href="/contact">wachtlijst</a> zetten. Dan hoor je als eerste wanneer je een afspraak kunt maken.</p>
+
+<h3>Bronnen</h3>
+
+<ul>
+<li>Nederlandse Vereniging voor Dermatologie en Venereologie (NVDV), patiëntenfolder <a href="https://nvdv.nl/folders/laserbehandeling-met-een-ontharingslaser" target="_blank" rel="noopener">Laserbehandeling met een ontharingslaser</a>.</li>
+<li>Groene Hart Ziekenhuis, patiëntenfolder <a href="https://www.ghz.nl/media/xdkd11bi/04-05-036-laserontharing.pdf" target="_blank" rel="noopener">Laserontharing</a> (pdf, oktober 2026).</li>
+<li>Jeroen Bosch Ziekenhuis, patiënteninformatie <a href="https://www.jeroenboschziekenhuis.nl/behandelingen/laserontharen/pdf" target="_blank" rel="noopener">Laserontharen</a>.</li>
+<li>Mayo Clinic, <a href="https://www.mayoclinic.org/tests-procedures/laser-hair-removal/about/pac-20394555" target="_blank" rel="noopener">Laser hair removal</a>, 21 juli 2026.</li>
+<li>UCSF Health, <a href="https://www.ucsfhealth.org/care/treatments/laser-hair-removal" target="_blank" rel="noopener">Laser Hair Removal</a>.</li>
+<li>American Society of Plastic Surgeons (ASPS), <a href="https://www.plasticsurgery.org/news/articles/smooth-sailing-planning-for-warmer-weather-with-laser-hair-removal" target="_blank" rel="noopener">Smooth sailing: Planning for warmer weather with laser hair removal</a>, 28 april 2026.</li>
+<li>KNMI, <a href="https://www.knmi.nl/kennis-en-datacentrum/uitleg/zonkracht" target="_blank" rel="noopener">Uitleg over zonkracht</a>, en RIVM, <a href="https://www.rivm.nl/zonkracht/voorjaar" target="_blank" rel="noopener">Zonkracht in het voorjaar</a>.</li>
+<li>Weeronline, <a href="https://www.weeronline.nl/nieuws/zo-krachtig-is-de-zon-tijdens-wintersport" target="_blank" rel="noopener">Zo krachtig is de zon tijdens wintersport</a>, 22 maart 2026, en een bericht over <a href="https://www.weeronline.nl/nieuws/kerstvakantie-zon-plotselinge-hoge-zonkracht" target="_blank" rel="noopener">de zonkracht in de kerstvakantie</a>, 4 december 2026.</li>
+<li>Randall VA, Ebling FJ. <a href="https://pubmed.ncbi.nlm.nih.gov/2003996/" target="_blank" rel="noopener">Seasonal changes in human hair growth</a>. British Journal of Dermatology 1991;124(2):146-151 (samenvatting).</li>
+</ul>
+
+<p><em>Dit artikel geeft algemene informatie en vervangt geen persoonlijk advies. Bronnen geraadpleegd in december 2026. Beeld: SkinTech.</em></p>
+`,
+bodyEn: `
+<p>If you want smooth legs in summer, you will often hear that you should start laser treatment in winter. Is that true? Partly. Winter makes it easier, but the season is not what matters most.</p>
+
+<h3>The short answer</h3>
+
+<p>Winter is a handy time to start. Your skin is usually not tanned and is easy to keep out of the sun. The laser itself works the same way in every season. A full series does not fit into one winter either, so spring and summer will come into it whatever you do. That is why your skin matters more than the month: it should not be tanned, and you need to be able to keep it out of the sun for weeks.</p>
+
+<h3>Why the sun matters so much</h3>
+
+<p>A hair removal laser aims at the pigment in the hair. Tanned skin holds more pigment too, and it catches part of the light. That gives you a higher chance of light or dark patches. The risk also goes up if the skin is in the sun after a treatment, write the NVDV, the Dutch society of dermatologists, and the Mayo Clinic.</p>
+
+<p>So the skin has to stay out of the sun before and after a treatment. The sources differ on how long:</p>
+
+<ul>
+<li><strong>Before:</strong> six weeks, according to the NVDV and Groene Hart Ziekenhuis, a hospital in Gouda.</li>
+<li><strong>After:</strong> three weeks according to the Dutch hospital Jeroen Bosch Ziekenhuis, four according to Groene Hart Ziekenhuis, six according to the Mayo Clinic and up to twelve according to the NVDV.</li>
+<li><strong>Sunbeds and self-tanner:</strong> better not. According to UCSF, the university hospital in San Francisco, a tan from a bottle has to fade completely first as well.</li>
+</ul>
+
+<p>There are often four to eight weeks between two treatments. Add up the weeks before and after, and the sun rules apply throughout the whole series, not only at the start.</p>
+
+<h3>What winter makes easier</h3>
+
+<ul>
+<li><strong>The sun is weak.</strong> In December and January the UV index in the Netherlands does not go above 1, reports Weeronline. At 1 or 2 there is hardly any risk of skin damage, according to the Dutch weather institute KNMI. That changes quickly: from the end of March the UV index can reach 3, writes the health institute RIVM, and then you need protection.</li>
+<li><strong>Your skin is covered.</strong> No sun gets through a jumper and long trousers. Nobody will notice red skin after a treatment either.</li>
+<li><strong>Your summer tan has usually gone.</strong> So you no longer have to wait for that.</li>
+</ul>
+
+<p>The American Society of Plastic Surgeons (ASPS) also calls the end of winter and the start of spring a good moment, because most people are still pale then.</p>
+
+<h3>What winter does not solve</h3>
+
+<p><strong>A series takes longer than a winter.</strong> Groene Hart Ziekenhuis expects six to eight treatments on average, six to eight weeks apart. That is about seven months to just over a year. If you start in mid-January, you will have had three treatments before 1 June with eight weeks in between, and four with six weeks. According to the NVDV, hair growth is usually reduced by about 50 to 60 percent after three to five treatments. So by June you may already have less hair, but you are not done yet. The rest of the series falls in summer.</p>
+
+<p><strong>A winter holiday counts too.</strong> In the Alps the UV index is often 3 in February and about 6 around midday in March, reports Weeronline. On Tenerife it is 4 to 5 in the Christmas holidays, and on Curaçao it even reaches 11 in January. A week of sun just before or after a treatment cancels out the advantage of winter.</p>
+
+<p><strong>Nobody has shown that the laser works better in winter.</strong> Hair does not grow equally fast all year. In a British study from 1991 with fourteen men, beard hair grew slowest in January and February and fastest in July. Whether that makes any difference to a laser, we do not know. We found no research that compares results by season.</p>
+
+<h3>Can you also start in spring or summer?</h3>
+
+<p>Yes, as long as your skin is not tanned and you can keep the area out of the sun. The NVDV does write that it is sometimes wiser not to have treatment in summer. It depends on the area:</p>
+
+<ul>
+<li><strong>Underarms and bikini line</strong> are usually covered. The season matters least there, as long as you take care on the beach.</li>
+<li><strong>Arms and legs</strong> are often bare in summer. If you cannot or do not want to cover them for weeks, autumn is a better moment.</li>
+<li><strong>The face</strong> is uncovered all year. The Mayo Clinic advises a sunscreen with SPF 30 or higher every day between treatments.</li>
+</ul>
+
+<p>Just back from holiday with a tan? Then wait until it has faded completely.</p>
+
+<h3>How to pick your moment</h3>
+
+<ul>
+<li><strong>Get your calendar out.</strong> When will you be in the sun a lot in the coming months? Do not start within six weeks of a holiday in the sun, and do not plan one right after a treatment either.</li>
+<li><strong>Count back.</strong> If you want a large part of the series behind you by a certain date, start six months to a year earlier.</li>
+<li><strong>Stop waxing and epilating in time.</strong> At least four weeks beforehand, according to the Mayo Clinic and Groene Hart Ziekenhuis. Shaving is fine.</li>
+<li><strong>Keep an eye on the UV index.</strong> From 3 upwards you protect the treated skin with clothing or sunscreen. The RIVM advises at least SPF 30, the NVDV SPF 50 around a laser treatment.</li>
+</ul>
+
+<p>If you have dark skin, the chance of patches is higher in every season. You can read about that in <a href="/en/journal/laser-donkere-huid">Laser hair removal for dark skin</a>. Why there are weeks between the treatments is explained in <a href="/en/journal/hoeveel-sessies-laserontharing">How many laser hair removal sessions do you need?</a> And what to do just before and after a treatment is in <a href="/en/journal/prep-aftercare">our checklist for preparation and aftercare</a>.</p>
+
+<h3>How we do it</h3>
+
+<p>SkinTech opens in Amsterdam in the second quarter of 2027, so you cannot start with us this winter yet. With us, a first laser treatment will always follow an intake with a skin analysis. There we look at whether your skin is tanned, which area you want to treat and how much sun it gets. Sometimes the advice will then be to wait until autumn.</p>
+
+<p>Until we open you can join the <a href="/en/contact">waiting list</a>. You will then be the first to hear when you can make an appointment.</p>
+
+<h3>Sources</h3>
+
+<ul>
+<li>Dutch Society for Dermatology and Venereology (NVDV), patient leaflet <a href="https://nvdv.nl/folders/laserbehandeling-met-een-ontharingslaser" target="_blank" rel="noopener">Laserbehandeling met een ontharingslaser</a> (in Dutch).</li>
+<li>Groene Hart Ziekenhuis, patient leaflet <a href="https://www.ghz.nl/media/xdkd11bi/04-05-036-laserontharing.pdf" target="_blank" rel="noopener">Laserontharing</a> (pdf, October 2026, in Dutch).</li>
+<li>Jeroen Bosch Ziekenhuis, patient information <a href="https://www.jeroenboschziekenhuis.nl/behandelingen/laserontharen/pdf" target="_blank" rel="noopener">Laserontharen</a> (in Dutch).</li>
+<li>Mayo Clinic, <a href="https://www.mayoclinic.org/tests-procedures/laser-hair-removal/about/pac-20394555" target="_blank" rel="noopener">Laser hair removal</a>, 21 July 2026.</li>
+<li>UCSF Health, <a href="https://www.ucsfhealth.org/care/treatments/laser-hair-removal" target="_blank" rel="noopener">Laser Hair Removal</a>.</li>
+<li>American Society of Plastic Surgeons (ASPS), <a href="https://www.plasticsurgery.org/news/articles/smooth-sailing-planning-for-warmer-weather-with-laser-hair-removal" target="_blank" rel="noopener">Smooth sailing: Planning for warmer weather with laser hair removal</a>, 28 April 2026.</li>
+<li>KNMI, <a href="https://www.knmi.nl/kennis-en-datacentrum/uitleg/zonkracht" target="_blank" rel="noopener">Uitleg over zonkracht</a>, and RIVM, <a href="https://www.rivm.nl/zonkracht/voorjaar" target="_blank" rel="noopener">Zonkracht in het voorjaar</a> (both about the UV index, in Dutch).</li>
+<li>Weeronline, <a href="https://www.weeronline.nl/nieuws/zo-krachtig-is-de-zon-tijdens-wintersport" target="_blank" rel="noopener">Zo krachtig is de zon tijdens wintersport</a>, 22 March 2026, and a report on <a href="https://www.weeronline.nl/nieuws/kerstvakantie-zon-plotselinge-hoge-zonkracht" target="_blank" rel="noopener">the UV index in the Christmas holidays</a>, 4 December 2026 (in Dutch).</li>
+<li>Randall VA, Ebling FJ. <a href="https://pubmed.ncbi.nlm.nih.gov/2003996/" target="_blank" rel="noopener">Seasonal changes in human hair growth</a>. British Journal of Dermatology 1991;124(2):146-151 (abstract).</li>
+</ul>
+
+<p><em>This article gives general information and does not replace personal advice. Sources consulted in December 2026. Image: SkinTech.</em></p>
+`
+},
+
+// ============================================================
 // SHAVING, WAXING OR LASER: WHICH SUITS YOU? (27 December 2026)
 // ============================================================
 

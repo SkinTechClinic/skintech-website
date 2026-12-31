@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://skintechclinic.nl/journal</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/journal"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/journal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/journal"/>
@@ -55,6 +55,13 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/contact"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/contact"/>
+  </url>
+  <url>
+    <loc>https://skintechclinic.nl/journal/beste-tijd-laserontharing</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/journal/beste-tijd-laserontharing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/journal/beste-tijd-laserontharing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/journal/beste-tijd-laserontharing"/>
   </url>
   <url>
     <loc>https://skintechclinic.nl/journal/scheren-harsen-of-laseren</loc>
@@ -184,7 +191,7 @@
   </url>
   <url>
     <loc>https://skintechclinic.nl/en/journal</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/journal"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/journal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/journal"/>
@@ -195,6 +202,13 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/contact"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/contact"/>
+  </url>
+  <url>
+    <loc>https://skintechclinic.nl/en/journal/beste-tijd-laserontharing</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://skintechclinic.nl/journal/beste-tijd-laserontharing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skintechclinic.nl/en/journal/beste-tijd-laserontharing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skintechclinic.nl/journal/beste-tijd-laserontharing"/>
   </url>
   <url>
     <loc>https://skintechclinic.nl/en/journal/scheren-harsen-of-laseren</loc>
