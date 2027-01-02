@@ -217,7 +217,8 @@ const today = process.env.BUILD_DATE || new Intl.DateTimeFormat('en-CA', { timeZ
 const LASTMOD_FILE = path.join(ROOT, 'tools/lastmod.json');
 const lastmod = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
 for (const p of pages) {
-  const content = p.html.replace(/\?v=[0-9a-f]{8}/g, '');
+  // File stamps and the year in the footer are not a change of the page (fixed at 2026 so that older hashes stay valid).
+  const content = p.html.replace(/\?v=[0-9a-f]{8}/g, '').replace(/© 20\d\d/g, '© 2026');
   const hash = crypto.createHash('sha256').update(content).digest('hex').slice(0, 16);
   if (!lastmod[p.file] || lastmod[p.file].hash !== hash) lastmod[p.file] = { hash, date: today };
 }
